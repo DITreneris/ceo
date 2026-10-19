@@ -18,7 +18,7 @@ Use this block as the canonical reference when updating README, launch docs, Cur
 | **Storefront copy SOT** | `config/sot.json` → `copy.pdfStorefront`, `copy.hero` (secondary CTA → `#pdf-guides`) |
 | **PDF storefront (IA slim v4)** | Header + 2 lean cards + section trust row + **Purchase FAQ** (3 buyer items); no compare strip, testimonials, or publisher strip |
 | **FAQ split** | Footer **Product FAQ** (3 items, JSON-LD) vs `#pdf-guides-faq` **Purchase FAQ** (`buyerFaq` ×3) |
-| **Outbound UTM → `.app`** | Community CTA `utm_medium=community`; Product FAQ `faq`; entity footer `entity_footer`. All `utm_source=ceo&utm_campaign=ecosystem`. Hero badge + hub map stay bare. |
+| **Outbound UTM → `.app`** | Community CTA `utm_medium=community`; Product FAQ `faq`; entity footer `entity_footer`; success page `success`; download email `download_email`. All `utm_source=ceo&utm_campaign=ecosystem`. Hero badge + hub map stay bare. |
 | **Storefront UI theme** | **Light only** (gold experience). No dark-mode toggle; legacy `di_ops_center_theme` cleared on load. |
 
 ## Paid PDFs (v2.1)

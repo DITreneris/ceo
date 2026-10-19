@@ -21,8 +21,8 @@ Share URL only: `https://www.promptanatomy.ceo/en/` (not `/lt/`, not `ceo-teal.v
 | Horizon | Outcome | Activities |
 |---------|---------|------------|
 | **Days 1–14** | Demand exists | 6 LinkedIn posts from the Monday brief; Production UTM verify (`community` / `faq` / `entity_footer`); 2× Phase 18 weekly log in `todo.md` |
-| **Days 15–45** | Spoke cash or clear miss | ~~EN Hub-primary community CTA~~ / ~~Operations-first post-copy upsell~~ (shipped 2026-09-10); ~~Phase 17b~~ closed; optional Strategy live test buy; continue 2–3 posts/week |
-| **Days 46–90** | Harvest visible | Named testimonial before any paid ads; success/email nudge to `.app` with `utm_source=ceo`; weekly hub PostHog check for `utm_source=ceo` |
+| **Days 15–45** | Spoke cash or clear miss | ~~EN Hub-primary community CTA~~ / ~~Operations-first post-copy upsell~~ (shipped 2026-09-10); ~~Phase 17b~~ closed; ~~optional Strategy live test buy~~ closed 2026-10-19 (Operations buy on 2026-09-02 is the only live proof); continue 2–3 posts/week |
+| **Days 46–90** | Harvest visible | Named testimonial before any paid ads; ~~success/email nudge to `.app` with `utm_source=ceo`~~ shipped 2026-10-19 (`utm_medium=success` / `download_email`); weekly hub PostHog check for `utm_source=ceo` |
 
 ## Self-sustain ledgers
 

@@ -246,7 +246,6 @@ Sister repo ([`DITreneris/teacher`](https://github.com/DITreneris/teacher)):
 - Real testimonials prieš stronger paid promotion.
 - WebP siblings PDF cover'iams ([`scripts/optimize-pdf-covers.js`](scripts/optimize-pdf-covers.js)) — sharp dep optional.
 - Programmatic OG generation (satori) — current SVG pipeline pakanka MVP.
-- CSP enforcement (current Report-Only).
 
 ---
 

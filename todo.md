@@ -4,7 +4,7 @@
 
 **Product goal:** Manage spoke ([promptanatomy.ceo](https://www.promptanatomy.ceo/en/)) is live. Self-sustain via (1) free weekly brief proof, (2) PDF cash ($9.99 / $19.99), (3) harvest CEO/COO attention to [promptanatomy.app](https://www.promptanatomy.app/) (39/99 EUR). Training checkout stays on `.app`. Demand GTM: [`docs/roadmap.md`](docs/roadmap.md).
 
-**Launch status (2026-09-03):** Phases 15–17 closed. Maturity interiors 21/43 on Blob. Webhook must stay `https://www.promptanatomy.ceo/api/stripe-webhook/`. `allowPlaceholderCheckout: false`. Strategy ($19.99) test buy optional.
+**Launch status (2026-09-03):** Phases 15–17 closed. Maturity interiors 21/43 on Blob. Webhook must stay `https://www.promptanatomy.ceo/api/stripe-webhook/`. `allowPlaceholderCheckout: false`. Strategy ($19.99) optional test buy closed 2026-10-19. The Operations purchase on 2026-09-02 is the only live proof.
 
 ## Now → Next → Later
 
@@ -12,14 +12,14 @@
 
 1. Phase 18 weekly log (table below) — Stripe sales, refunds, support, hub `utm_source=ceo`.
 2. LinkedIn 2–3×/week from the Monday brief. Pillars: unclear ROI · random prompting · weak ownership. Share only `https://www.promptanatomy.ceo/en/`.
-3. Confirm Production UTM: `community` / `faq` / `entity_footer` (`utm_source=ceo&utm_campaign=ecosystem`). Hero badge stays bare.
+3. Confirm Production UTM: `community` / `faq` / `entity_footer` / `success` / `download_email` (`utm_source=ceo&utm_campaign=ecosystem`). Hero badge stays bare.
 4. Phase 17b — canonical address, version labels, quick picks (hygiene before paid promotion).
 
 **Next (P1 — conversion code):**
 
 - ~~EN community: Hub primary (gold), Telegram secondary~~ — **Done 2026-09-10** (EN static + generator LT branch).
 - ~~Operations-first post-copy upsell~~ — **Done 2026-09-10** (hidden until Copy; CTA → `#operating-pdf`).
-- Optional Strategy ($19.99) live test buy.
+- ~~Optional Strategy ($19.99) live test buy~~ — **Closed 2026-10-19**. Operations purchase is the only live proof.
 - ~~PDF content maturity / Phase 17 deploy / DS 1.1 / Max ROI activation~~ — **Done 2026-09-03** (see Build history).
 
 **Later (P2):**
@@ -28,7 +28,6 @@
 - Mobile View brief chip (no DOM reorder).
 - WebP siblings: `npm i -D sharp && npm run optimize:covers` → `<picture>` in PDF cards.
 - Programmatic OG (satori) — SVG pipeline enough for MVP.
-- CSP enforcement (currently Report-Only).
 
 **WON'T:**
 

@@ -353,6 +353,8 @@ function buildEmailText(product, downloadUrl) {
     '14-day no-questions-asked refund: reply to this email or to your Stripe receipt.',
     'Questions: info@promptanatomy.app',
     '',
+    'Continue with Prompt Anatomy training: https://www.promptanatomy.app/?utm_source=ceo&utm_medium=download_email&utm_campaign=ecosystem',
+    '',
     'Prompt Anatomy'
   ].join('\n');
 }
@@ -365,6 +367,7 @@ function buildEmailHtml(product, downloadUrl) {
     '<p>This secure link expires in ' + days + ' days. You also received a Stripe receipt.</p>',
     '<p>Executive license — internal leadership team use. <a href="https://www.promptanatomy.ceo/terms/#paid-pdf-license">Full license</a>.</p>',
     '<p>14-day no-questions-asked refund: reply to this email.</p>',
+    '<p>Continue with Prompt Anatomy training: <a href="https://www.promptanatomy.app/?utm_source=ceo&utm_medium=download_email&utm_campaign=ecosystem">promptanatomy.app</a>.</p>',
     '<p>Prompt Anatomy</p>'
   ].join('');
 }

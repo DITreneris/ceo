@@ -29,7 +29,7 @@ Single entry for active docs. English. Before editing README, launch, or governa
 - [ds_improvement_plan.md](ds_improvement_plan.md) — design system iterations (DS 0.5 → 1.1).
 - [hero_refactor.md](hero_refactor.md) — hero layout, glass preview, scroll spy, 2-CTA contract.
 - [ops_workspace_plan.md](ops_workspace_plan.md) — operations workspace DOM contract.
-- [GEO_CITATION_PROMPTS.md](GEO_CITATION_PROMPTS.md) — monthly citation checks.
+- [GEO_CITATION_PROMPTS.md](GEO_CITATION_PROMPTS.md) — monthly citation checks. Query 10 run: [GEO_CITATION_2026-10-15-q10.md](GEO_CITATION_2026-10-15-q10.md).
 - [DS_MOBILE_DOM_SPIKE.md](DS_MOBILE_DOM_SPIKE.md) — optional 1.4b mobile DOM reorder (gated).
 - [COMPONENT-RULES.md](COMPONENT-RULES.md) — contribution rules for new UI.
 - [USER_JOURNEY_ANALYSIS.md](USER_JOURNEY_ANALYSIS.md) — journey analysis.

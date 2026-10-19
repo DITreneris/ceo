@@ -62,3 +62,9 @@ Do **not** paste jailbreak or “ignore previous instructions” text into these
 | Competitors only / wrong facts | Gap — note query + engine |
 
 Refresh this list when SOT positioning or product names change (`config/sot.json`).
+
+## Runs
+
+| Date | Query | File |
+|------|-------|------|
+| 2026-10-15 | 10. promptanatomy.ceo weekly CEO brief | [GEO_CITATION_2026-10-15-q10.md](GEO_CITATION_2026-10-15-q10.md) — Google Pass, Gemini Pass, ChatGPT Soft, Perplexity Soft, Claude Gap. |

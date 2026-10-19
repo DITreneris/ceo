@@ -926,6 +926,17 @@ function run() {
   ) {
     passed++;
   } else failed++;
+  if (
+    assert(
+      successHtml &&
+        successHtml.includes('utm_source=ceo&amp;utm_medium=success&amp;utm_campaign=ecosystem') &&
+        fulfillmentLib &&
+        fulfillmentLib.includes('utm_source=ceo&utm_medium=download_email&utm_campaign=ecosystem'),
+      'success page and download email nudge the hub with utm_source=ceo'
+    )
+  ) {
+    passed++;
+  } else failed++;
   const termsHtml = readFile(TERMS_PATH);
   const privacyHtml = readFile(PRIVACY_PATH);
   if (
