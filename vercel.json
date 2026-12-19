@@ -1,10 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "echo skip",
   "buildCommand": "echo redirect-only",
   "outputDirectory": ".",
   "framework": null,
   "redirects": [
-    { "source": "/(.*)priva(cy|tumas)(.*)", "destination": "https://www.promptanatomy.app/privacy", "statusCode": 301 },
+    { "source": "/(.*)privatumas(.*)", "destination": "https://www.promptanatomy.app/lt/privacy", "statusCode": 301 },
+    { "source": "/(.*)privacy(.*)", "destination": "https://www.promptanatomy.app/privacy", "statusCode": 301 },
     { "source": "/terms:rest(.*)", "destination": "https://www.promptanatomy.app/terms", "statusCode": 301 },
     { "source": "/lt", "destination": "https://www.promptanatomy.app/playbooks/executives/lt/", "statusCode": 301 },
     { "source": "/lt/(.*)", "destination": "https://www.promptanatomy.app/playbooks/executives/lt/", "statusCode": 301 },
